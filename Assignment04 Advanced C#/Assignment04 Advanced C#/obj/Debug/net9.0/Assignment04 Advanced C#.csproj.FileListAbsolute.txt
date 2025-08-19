@@ -1,0 +1,15 @@
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\Assignment04 Advanced C#.GeneratedMSBuildEditorConfig.editorconfig
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\Assignment04 Advanced C#.AssemblyInfoInputs.cache
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\Assignment04 Advanced C#.AssemblyInfo.cs
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\Assignment04 Advanced C#.csproj.CoreCompileInputs.cache
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\Assignment04 Advanced C#.sourcelink.json
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\bin\Debug\net9.0\Assignment04 Advanced C#.exe
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\bin\Debug\net9.0\Assignment04 Advanced C#.deps.json
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\bin\Debug\net9.0\Assignment04 Advanced C#.runtimeconfig.json
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\bin\Debug\net9.0\Assignment04 Advanced C#.dll
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\bin\Debug\net9.0\Assignment04 Advanced C#.pdb
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\Assignment04 Advanced C#.dll
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\refint\Assignment04 Advanced C#.dll
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\Assignment04 Advanced C#.pdb
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\Assignment04 Advanced C#.genruntimeconfig.cache
+S:\Road to full stack\BackEnd\Assignments\C#\Assignment04 Advanced C#\Assignment04 Advanced C#\obj\Debug\net9.0\ref\Assignment04 Advanced C#.dll
